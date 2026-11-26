@@ -64,6 +64,10 @@ A support-operations dashboard that cleans a sample ticket export and reports se
   *June 2022 – December 2023*  
   Supported enterprise web applications built with JavaScript, Node.js, and React.js. Used browser developer tools, application logs, and Postman to investigate issues, and managed customer incidents through Jira and ServiceNow.
 
+## Certifications
+
+- **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services (AWS) · [Verify credential on Credly](https://www.credly.com/badges/10641d52-0fff-42d5-8768-3f90a6292f55/public_url)
+
 ## Connect
 
 - **Portfolio:** https://sajidmanzoor730.github.io/sajid-portfolio/
