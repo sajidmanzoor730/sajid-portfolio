@@ -151,7 +151,7 @@ main,header,footer{position:relative;z-index:1}
     <div class="pill"><i></i>Technical Support · Troubleshooting · Operations</div>
     <h1 aria-label="Projects"><span class="w" aria-hidden="true"><i class="cy" style="--i:0">Projects</i></span></h1>
     <p class="lead">Eight projects covering AI reliability, ITSM integration, Java backend systems, data streaming, protocol troubleshooting, support operations and security investigation.</p>
-    <div class="jump"><a href="#rag">RAG Triage</a><a href="#servicenow">ServiceNow Incident Sync</a><a href="#production">Production Support Intelligence</a><a href="#kafka">Kafka Connect Toolkit</a><a href="#voip">VoIP toolkit</a><a href="#smtp">SMTP/IMAP lab</a><a href="#helpdesk">Helpdesk dashboard</a><a href="#security">Security lab</a></div>
+    <div class="jump"><a href="#rag">RAG Triage</a><a href="#servicenow">ServiceNow Incident Sync</a><a href="#production">Production Support Intelligence</a><a href="#kafka">Kafka Connect Ops Guardian</a><a href="#voip">VoIP toolkit</a><a href="#smtp">SMTP/IMAP lab</a><a href="#helpdesk">Helpdesk dashboard</a><a href="#security">Security lab</a></div>
   </div>
 </header>
 
@@ -165,12 +165,12 @@ main,header,footer{position:relative;z-index:1}
 
     <article class="proj rv" id="rag">
       <div>
-        <div class="num">01 <span class="lab best">Featured project</span></div>
+        <div class="num">01 <span class="lab best">Headline project</span></div>
         <h3>RAG Triage</h3>
-        <p>A diagnostic tool for retrieval failures, unsupported answers and contradictions in retrieval-augmented generation, with reproducible evaluation, evidence-based remediation and a local incident console.</p>
+        <p>Headline project: diagnoses retrieval failures, unsupported answers and contradictions in RAG. Verified semantic evaluation achieved 27/30 (90%) on development cases and 19/20 (95%) on a separate authored holdout, versus 20/30 (66.7%) and 16/20 (80%) for the lexical baseline.</p>
         <div class="tech"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>Hybrid retrieval</span><span>NLI</span></div>
         <ul class="pts"><li>Lexical and hybrid retrieval</li><li>Claim-level evidence checks</li><li>Failure classification</li><li>Reproducible benchmarks</li></ul>
-        <div class="evi"><b>Scope note:</b> Authored documentation-grounded evaluation cases and a local console; benchmark scores do not establish production performance.</div>
+        <div class="evi"><b>Scope note:</b> Verified CI: <a href="https://github.com/sajidmanzoor730/rag-triage/actions/runs/47069005359" target="_blank" rel="noopener">baseline results</a> and <a href="https://github.com/sajidmanzoor730/rag-triage/actions/runs/47069005375" target="_blank" rel="noopener">semantic results</a>. The 20-case holdout was newly authored with a separate corpus; not an independently collected benchmark. These scores do not establish production performance.</div>
         <div class="btns"><a class="btn pri sm" href="https://github.com/sajidmanzoor730/rag-triage#readme" target="_blank" rel="noopener">Documentation &amp; demo →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/rag-triage" target="_blank" rel="noopener">GitHub →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/rag-triage/actions" target="_blank" rel="noopener">CI results →</a></div>
       </div>
       <div class="side"><div class="panel"><h4>Engineering workflow</h4><div class="mini"><div><b>Retrieve</b><small>Rank candidate evidence</small></div><div><b>Verify</b><small>Check answer claims</small></div><div><b>Classify</b><small>Identify failure type</small></div><div><b>Triage</b><small>Record diagnostic findings</small></div></div></div></div>
@@ -205,14 +205,14 @@ main,header,footer{position:relative;z-index:1}
     <article class="proj rv" id="kafka">
       <div>
         <div class="num">04 <span class="lab best">Featured project</span></div>
-        <h3>Kafka Connect Toolkit</h3>
-        <p>Custom Java Kafka Connect REST source and JDBC sink connectors with incremental offsets, bounded retries, transactional batching, dead-letter routing and operational monitoring.</p>
+        <h3>Kafka Connect Ops Guardian</h3>
+        <p>Operational monitoring and failure detection for custom Kafka Connect REST source and JDBC sink connectors: Prometheus alerts for task failures, dead-letter routing and sustained sink lag, with JMX metrics and Grafana dashboards.</p>
         <div class="tech"><span>Java 17</span><span>Kafka Connect</span><span>JDBC</span><span>MySQL</span><span>Docker</span><span>Grafana</span></div>
-        <ul class="pts"><li>REST polling and checkpointing</li><li>JDBC batching and upserts</li><li>Malformed-record DLQ</li><li>Containerized integration tests</li></ul>
-        <div class="evi"><b>Scope note:</b> Local synthetic infrastructure; source checkpointing assumes stable ascending IDs, and production readiness is not claimed.</div>
+        <ul class="pts"><li>Connector task failure alerts</li><li>Dead-letter routing alerts</li><li>Sustained sink lag detection</li><li>Grafana and JMX monitoring</li></ul>
+        <div class="evi"><b>Scope note:</b> Ops Guardian is the monitoring-focused presentation of Kafka Connect Toolkit, not a separate repository. Prometheus rules detect task failures, DLQ routing and sustained lag; notification delivery requires separate Alertmanager configuration. Local synthetic infrastructure, not production validation.</div>
         <div class="btns"><a class="btn pri sm" href="https://github.com/sajidmanzoor730/kafka-connect-toolkit#readme" target="_blank" rel="noopener">Documentation &amp; demo →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/kafka-connect-toolkit" target="_blank" rel="noopener">GitHub →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/kafka-connect-toolkit/actions" target="_blank" rel="noopener">CI results →</a></div>
       </div>
-      <div class="side"><div class="panel"><h4>Engineering workflow</h4><div class="mini"><div><b>REST source</b><small>Poll and checkpoint</small></div><div><b>Kafka</b><small>Transport records</small></div><div><b>JDBC sink</b><small>Batch and persist</small></div><div><b>Observability</b><small>Monitor retries and lag</small></div></div></div></div>
+      <div class="side"><div class="panel"><h4>Engineering workflow</h4><div class="mini"><div><b>JMX metrics</b><small>Collect task signals</small></div><div><b>Prometheus</b><small>Detect failures and lag</small></div><div><b>DLQ</b><small>Track malformed records</small></div><div><b>Grafana</b><small>Investigate connector health</small></div></div></div></div>
     </article>
 
     <article class="proj rv" id="voip">
