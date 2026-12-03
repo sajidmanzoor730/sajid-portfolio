@@ -266,28 +266,52 @@ footer a:hover{color:var(--text);text-decoration:underline}
 <main>
 <section id="work" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
   <h2 class="rv">Projects</h2>
-  <p class="sub rv">Projects are ordered by relevance to technical support engineering. Three are listed on my resume (VoIP, SMTP/IMAP and Helpdesk); the Microsoft Security lab is an additional practice project.</p>
+  <p class="sub rv">Featured engineering projects lead with AI reliability, ITSM integration, Java backend operations and streaming systems, followed by protocol troubleshooting, support analytics and security investigation.</p>
   <div class="bento">
-    <article class="tile t1 rv"><div class="tag">#1 · VoIP and network troubleshooting</div>
+    <article class="tile t1 rv"><div class="tag">#1 · AI reliability and diagnostics</div>
+      <h3>RAG Triage</h3>
+      <p>A diagnostic tool for retrieval failures, unsupported answers and contradictions in retrieval-augmented generation, with reproducible evaluation, evidence-based remediation and a local incident console.</p>
+      <div class="viz"><div class="pipe2"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>Hybrid retrieval</span></div></div>
+      <div class="tbtns"><a class="btn pri sm" href="projects.html#rag">Explore project</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/rag-triage" target="_blank" rel="noopener">GitHub</a></div>
+    </article>
+    <article class="tile t2 rv"><div class="tag">#2 · ITSM and bidirectional integration</div>
+      <h3>ServiceNow Incident Sync</h3>
+      <p>A bidirectional incident integration reference implementation with authenticated REST requests, signed webhooks, persistent queues, bounded retries and incident closure synchronization.</p>
+      <div class="viz"><div class="pipe2"><span>Python</span><span>ServiceNow</span><span>REST</span><span>HMAC</span></div></div>
+      <div class="tbtns"><a class="btn pri sm" href="projects.html#servicenow">Explore project</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/servicenow-incident-sync" target="_blank" rel="noopener">GitHub</a></div>
+    </article>
+    <article class="tile t3 rv"><div class="tag">#3 · Java backend and incident operations</div>
+      <h3>Production Support Intelligence</h3>
+      <p>A Java 21 and Spring Boot platform demonstrating incident lifecycle management, severity-based SLA deadlines, rule-based diagnostic triage and operational metrics.</p>
+      <div class="viz"><div class="pipe2"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>Flyway</span></div></div>
+      <div class="tbtns"><a class="btn pri sm" href="projects.html#production">Explore project</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/production-support-intellegence" target="_blank" rel="noopener">GitHub</a></div>
+    </article>
+    <article class="tile t4 rv"><div class="tag">#4 · Streaming and data integration</div>
+      <h3>Kafka Connect Toolkit</h3>
+      <p>Custom Java Kafka Connect REST source and JDBC sink connectors with incremental offsets, bounded retries, transactional batching, dead-letter routing and operational monitoring.</p>
+      <div class="viz"><div class="pipe2"><span>Java 17</span><span>Kafka Connect</span><span>JDBC</span><span>MySQL</span></div></div>
+      <div class="tbtns"><a class="btn pri sm" href="projects.html#kafka">Explore project</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/kafka-connect-toolkit" target="_blank" rel="noopener">GitHub</a></div>
+    </article>
+    <article class="tile t1 rv"><div class="tag">#5 · VoIP and network troubleshooting</div>
       <h3>VoIP Support Automation Toolkit</h3>
       <p>A Python and SQL toolkit for VoIP support: SIP log parsing, SQL investigation queries, Postman API health checks, Wireshark workflows and an incident-triage runbook. Built from public SIP/RTP sample captures.</p>
       <div class="viz"><div class="pipe2"><span>Wireshark</span><span>Python + SQL</span><span>Postman</span><span>Incident runbook</span></div></div>
       <div class="tbtns"><a class="btn pri sm" href="voip-support-automation.html">Read case study</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/voip-support-automation" target="_blank" rel="noopener">GitHub</a></div>
     </article>
-    <article class="tile t2 rv"><div class="tag">#2 · Email protocol troubleshooting</div>
+    <article class="tile t2 rv"><div class="tag">#6 · Email protocol troubleshooting</div>
       <h3>SMTP/IMAP Troubleshooting Lab</h3>
       <p>A zero-dependency Python diagnostic toolkit for SMTP and IMAP: checks DNS, TCP, TLS, authentication and mail-server policy; reproduces failures with local mock servers; and produces actionable troubleshooting evidence.</p>
       <div class="viz"><div class="pipe2"><span>DNS + TCP</span><span>STARTTLS · XOAUTH2</span><span>Mock servers</span><span>Python 3.11+</span></div></div>
       <!-- Demo link: GitHub shows the demo folder as source code. To make it a live page, enable GitHub Pages on the repo and point this link at the Pages URL. -->
       <div class="tbtns"><a class="btn pri sm" href="smtp-imap-troubleshooting-lab.html">Explore case study</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/smtp-imap-troubleshooting-lab" target="_blank" rel="noopener">GitHub source</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/smtp-imap-troubleshooting-lab/tree/main/demo" target="_blank" rel="noopener">Demo code</a></div>
     </article>
-    <article class="tile t3 rv"><div class="tag">#3 · Support operations and KPIs</div>
+    <article class="tile t3 rv"><div class="tag">#7 · Support operations and KPIs</div>
       <h3>Helpdesk KPI Dashboard</h3>
       <p>A Python and Streamlit dashboard built on a synthetic practice dataset: it cleans a ticket export (1,020 rows down to 1,000 unique tickets) and reports SLA adherence, CSAT and repeat-ticket rate.</p>
       <div class="viz"><div class="pipe2"><span>Python</span><span>Pandas</span><span>Streamlit</span><span>Data cleaning</span></div></div>
       <div class="tbtns"><a class="btn pri sm" href="helpdesk-kpi-dashboard.html">Read case study</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/helpdesk-kpi-dashboard" target="_blank" rel="noopener">GitHub</a><a class="btn sec sm" href="https://hedesk-dashboard.streamlit.app/" target="_blank" rel="noopener">Live demo</a></div>
     </article>
-    <article class="tile t4 security-tile rv"><div class="tag">#4 · Security incident investigation</div>
+    <article class="tile t4 security-tile rv"><div class="tag">#8 · Security incident investigation</div>
       <h3>Microsoft Security Investigation Lab</h3>
       <p>A practice lab covering endpoint-alert severity triage, suspicious-activity analysis, KQL, MITRE ATT&amp;CK mapping and incident reporting using clearly labelled lab data.</p>
       <div class="viz"><div class="pipe2"><span>Defender</span><span>Sentinel</span><span>KQL</span><span>MITRE ATT&amp;CK</span></div></div>

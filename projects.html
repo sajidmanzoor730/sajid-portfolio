@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Projects | Sajid Manzoor | Technical Support Engineer</title>
-<meta name="description" content="Technical support projects by Sajid Manzoor: VoIP/SIP troubleshooting, SMTP/IMAP diagnostics, helpdesk reporting and security incident investigation.">
+<meta name="description" content="Engineering projects by Sajid Manzoor: RAG diagnostics, ServiceNow integration, Java incident management, Kafka Connect, protocol troubleshooting and security.">
 <link rel="canonical" href="https://sajidmanzoor730.github.io/sajid-portfolio/projects.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sajid Manzoor">
 <meta property="og:url" content="https://sajidmanzoor730.github.io/sajid-portfolio/projects.html">
 <meta property="og:title" content="Projects | Sajid Manzoor">
-<meta property="og:description" content="VoIP/SIP troubleshooting, SMTP/IMAP diagnostics, helpdesk reporting and security incident investigation.">
+<meta property="og:description" content="RAG diagnostics, ServiceNow integration, Java incident management, Kafka Connect and technical support projects.">
 <meta property="og:image" content="https://sajidmanzoor730.github.io/sajid-portfolio/sajid.jpg">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#060914">
@@ -150,8 +150,8 @@ main,header,footer{position:relative;z-index:1}
   <div class="wrap">
     <div class="pill"><i></i>Technical Support · Troubleshooting · Operations</div>
     <h1 aria-label="Projects"><span class="w" aria-hidden="true"><i class="cy" style="--i:0">Projects</i></span></h1>
-    <p class="lead">Four projects covering troubleshooting, protocol analysis, support operations and incident investigation, ordered by relevance to technical support.</p>
-    <div class="jump"><a href="#voip">VoIP toolkit</a><a href="#smtp">SMTP/IMAP lab</a><a href="#helpdesk">Helpdesk dashboard</a><a href="#security">Security lab</a></div>
+    <p class="lead">Eight projects covering AI reliability, ITSM integration, Java backend systems, data streaming, protocol troubleshooting, support operations and security investigation.</p>
+    <div class="jump"><a href="#rag">RAG Triage</a><a href="#servicenow">ServiceNow Incident Sync</a><a href="#production">Production Support Intelligence</a><a href="#kafka">Kafka Connect Toolkit</a><a href="#voip">VoIP toolkit</a><a href="#smtp">SMTP/IMAP lab</a><a href="#helpdesk">Helpdesk dashboard</a><a href="#security">Security lab</a></div>
   </div>
 </header>
 
@@ -163,9 +163,61 @@ main,header,footer{position:relative;z-index:1}
 
   <div class="list">
 
+    <article class="proj rv" id="rag">
+      <div>
+        <div class="num">01 <span class="lab best">Featured project</span></div>
+        <h3>RAG Triage</h3>
+        <p>A diagnostic tool for retrieval failures, unsupported answers and contradictions in retrieval-augmented generation, with reproducible evaluation, evidence-based remediation and a local incident console.</p>
+        <div class="tech"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>Hybrid retrieval</span><span>NLI</span></div>
+        <ul class="pts"><li>Lexical and hybrid retrieval</li><li>Claim-level evidence checks</li><li>Failure classification</li><li>Reproducible benchmarks</li></ul>
+        <div class="evi"><b>Scope note:</b> Authored documentation-grounded evaluation cases and a local console; benchmark scores do not establish production performance.</div>
+        <div class="btns"><a class="btn pri sm" href="https://github.com/sajidmanzoor730/rag-triage#readme" target="_blank" rel="noopener">Documentation &amp; demo →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/rag-triage" target="_blank" rel="noopener">GitHub →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/rag-triage/actions" target="_blank" rel="noopener">CI results →</a></div>
+      </div>
+      <div class="side"><div class="panel"><h4>Engineering workflow</h4><div class="mini"><div><b>Retrieve</b><small>Rank candidate evidence</small></div><div><b>Verify</b><small>Check answer claims</small></div><div><b>Classify</b><small>Identify failure type</small></div><div><b>Triage</b><small>Record diagnostic findings</small></div></div></div></div>
+    </article>
+
+    <article class="proj rv" id="servicenow">
+      <div>
+        <div class="num">02 <span class="lab best">Featured project</span></div>
+        <h3>ServiceNow Incident Sync</h3>
+        <p>A bidirectional incident integration reference implementation with authenticated REST requests, signed webhooks, persistent queues, bounded retries and incident closure synchronization.</p>
+        <div class="tech"><span>Python</span><span>ServiceNow</span><span>REST</span><span>HMAC</span><span>SQLite</span><span>Docker</span></div>
+        <ul class="pts"><li>Durable inbox and outbox</li><li>Duplicate and stale-event handling</li><li>Dead-letter recovery</li><li>Closure webhooks</li></ul>
+        <div class="evi"><b>Scope note:</b> Local HTTP tests and ServiceNow-side templates; live ServiceNow instance validation is not claimed.</div>
+        <div class="btns"><a class="btn pri sm" href="https://github.com/sajidmanzoor730/servicenow-incident-sync#readme" target="_blank" rel="noopener">Documentation &amp; demo →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/servicenow-incident-sync" target="_blank" rel="noopener">GitHub →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/servicenow-incident-sync/actions" target="_blank" rel="noopener">CI results →</a></div>
+      </div>
+      <div class="side"><div class="panel"><h4>Engineering workflow</h4><div class="mini"><div><b>Source event</b><small>Validate and enqueue</small></div><div><b>REST delivery</b><small>Retry safely</small></div><div><b>ServiceNow</b><small>Resolve or close incident</small></div><div><b>Webhook</b><small>Apply reverse update</small></div></div></div></div>
+    </article>
+
+    <article class="proj rv" id="production">
+      <div>
+        <div class="num">03 <span class="lab best">Featured project</span></div>
+        <h3>Production Support Intelligence</h3>
+        <p>A Java 21 and Spring Boot platform demonstrating incident lifecycle management, severity-based SLA deadlines, rule-based diagnostic triage and operational metrics.</p>
+        <div class="tech"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>Flyway</span><span>Micrometer</span><span>Prometheus</span></div>
+        <ul class="pts"><li>Incident lifecycle and activity history</li><li>Severity-based SLA monitoring</li><li>Diagnostic rules</li><li>REST API and persistence</li></ul>
+        <div class="evi"><b>Scope note:</b> Synthetic incidents and local demonstration infrastructure; not a production-certified ITSM system.</div>
+        <div class="btns"><a class="btn pri sm" href="https://github.com/sajidmanzoor730/production-support-intellegence#readme" target="_blank" rel="noopener">Documentation &amp; demo →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/production-support-intellegence" target="_blank" rel="noopener">GitHub →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/production-support-intellegence/actions" target="_blank" rel="noopener">CI results →</a></div>
+      </div>
+      <div class="side"><div class="panel"><h4>Engineering workflow</h4><div class="mini"><div><b>Incident API</b><small>Create and assign</small></div><div><b>Lifecycle</b><small>Validate transitions</small></div><div><b>SLA monitor</b><small>Track deadlines</small></div><div><b>Metrics</b><small>Expose operational gauges</small></div></div></div></div>
+    </article>
+
+    <article class="proj rv" id="kafka">
+      <div>
+        <div class="num">04 <span class="lab best">Featured project</span></div>
+        <h3>Kafka Connect Toolkit</h3>
+        <p>Custom Java Kafka Connect REST source and JDBC sink connectors with incremental offsets, bounded retries, transactional batching, dead-letter routing and operational monitoring.</p>
+        <div class="tech"><span>Java 17</span><span>Kafka Connect</span><span>JDBC</span><span>MySQL</span><span>Docker</span><span>Grafana</span></div>
+        <ul class="pts"><li>REST polling and checkpointing</li><li>JDBC batching and upserts</li><li>Malformed-record DLQ</li><li>Containerized integration tests</li></ul>
+        <div class="evi"><b>Scope note:</b> Local synthetic infrastructure; source checkpointing assumes stable ascending IDs, and production readiness is not claimed.</div>
+        <div class="btns"><a class="btn pri sm" href="https://github.com/sajidmanzoor730/kafka-connect-toolkit#readme" target="_blank" rel="noopener">Documentation &amp; demo →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/kafka-connect-toolkit" target="_blank" rel="noopener">GitHub →</a><a class="btn sec sm" href="https://github.com/sajidmanzoor730/kafka-connect-toolkit/actions" target="_blank" rel="noopener">CI results →</a></div>
+      </div>
+      <div class="side"><div class="panel"><h4>Engineering workflow</h4><div class="mini"><div><b>REST source</b><small>Poll and checkpoint</small></div><div><b>Kafka</b><small>Transport records</small></div><div><b>JDBC sink</b><small>Batch and persist</small></div><div><b>Observability</b><small>Monitor retries and lag</small></div></div></div></div>
+    </article>
+
     <article class="proj rv" id="voip">
       <div>
-        <div class="num">01 <span class="lab best">Strongest technical support alignment</span><span class="lab res">Resume project</span></div>
+        <div class="num">05 <span class="lab best">Protocol troubleshooting</span><span class="lab res">Resume project</span></div>
         <h3>VoIP Support Automation Toolkit</h3>
         <p>A workflow for investigating SIP/VoIP issues: parsing logs, inspecting packets, analysing RTP measurements, running API health checks, classifying incidents and documenting escalation paths.</p>
         <div class="tech"><span>Python</span><span>SIP</span><span>RTP</span><span>Wireshark/TShark</span><span>SQL</span><span>Postman</span></div>
@@ -183,7 +235,7 @@ main,header,footer{position:relative;z-index:1}
 
     <article class="proj rv" id="smtp">
       <div>
-        <div class="num">02 <span class="lab res">Resume project</span></div>
+        <div class="num">06 <span class="lab res">Resume project</span></div>
         <h3>SMTP/IMAP Troubleshooting Lab</h3>
         <p>A zero-dependency toolkit that identifies whether an email failure comes from DNS, TCP, TLS, authentication or server policy. It includes protocol probes that act as a mail user agent (MUA) against mail transfer agents (MTA), a diagnosis engine that maps reply codes and TLS or socket errors to likely causes, and a fault-injecting mock server that reproduces nine failures.</p>
         <div class="tech"><span>Python</span><span>SMTP/IMAP</span><span>TLS</span><span>OAuth2</span><span>GitHub Actions</span></div>
@@ -205,7 +257,7 @@ main,header,footer{position:relative;z-index:1}
 
     <article class="proj rv" id="helpdesk">
       <div>
-        <div class="num">03 <span class="lab res">Resume project</span></div>
+        <div class="num">07 <span class="lab res">Resume project</span></div>
         <h3>Helpdesk KPI Dashboard</h3>
         <p>A Streamlit dashboard built on a synthetic practice dataset. It cleans a ticket export (1,020 rows down to 1,000 unique tickets) and reports SLA adherence, CSAT and repeat-ticket rate.</p>
         <div class="tech"><span>Python</span><span>Pandas</span><span>Streamlit</span></div>
@@ -223,7 +275,7 @@ main,header,footer{position:relative;z-index:1}
 
     <article class="proj rv" id="security">
       <div>
-        <div class="num">04 <span class="lab add">Additional project</span></div>
+        <div class="num">08 <span class="lab add">Additional project</span></div>
         <h3>Microsoft Security Investigation Lab</h3>
         <p>A practice investigation workflow covering endpoint-alert severity triage, suspicious-activity analysis, KQL queries, MITRE ATT&amp;CK mapping, response notes and escalation decisions.</p>
         <div class="tech"><span>KQL</span><span>Microsoft Sentinel</span><span>Defender</span></div>
